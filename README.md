@@ -29,9 +29,9 @@
 
 
 ## Output:
-<img width="1007" height="637" alt="Screenshot 2026-12-02 153942" src="https://github.com/user-attachments/assets/8c9a0c2e-5160-4746-8299-621f99dde664" />
-<img width="1002" height="547" alt="Screenshot 2026-12-02 154101" src="https://github.com/user-attachments/assets/16c7cf34-526e-468c-96ce-b2e16272ef47" />
-<img width="1002" height="455" alt="Screenshot 2026-12-02 154115" src="https://github.com/user-attachments/assets/58a6df6e-8702-4605-b705-4992f889885a" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-06 at 00 23 23" src="https://github.com/user-attachments/assets/ddff2405-1f83-4a82-836b-ba5b970aacf4" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-06 at 00 23 23 (1)" src="https://github.com/user-attachments/assets/4992ed26-842e-44ad-ba1c-2638779abbfb" />
+
 
 
 
