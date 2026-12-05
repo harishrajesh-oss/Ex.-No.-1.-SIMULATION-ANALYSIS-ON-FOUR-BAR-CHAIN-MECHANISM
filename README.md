@@ -25,6 +25,7 @@
 ###   3. With B as centre, BC = AD = 120mm draw an arc 
 ###   4. With D as centre, CD = 60 mm draw another arc 
 ###   5. Join BC and DC 
+###   6.The stimulation is done using virtual labs
 
 
 
